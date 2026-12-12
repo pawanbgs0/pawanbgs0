@@ -1,40 +1,27 @@
-# Hi there, I'm [Pawan Kumar](https://pawanbgs0.github.io/Portfolio/) 👋
+# Pawan Kumar
 
-## I'm a budding Software Engineer and an Amateur writer
+**Backend Software Engineer | Distributed Systems & Platform Engineering | Python, Microservices, Redis, MongoDB and Gen AI**
 
-- 🔭 I’m currently working on a few side projects using React, Node, and MongoDB!
-- 🌱 I’m currently learning more about AWS and DevOps.
-- 👯 I’m looking to collaborate with other content creators and developers.
-- 🥅 2023 Goals: Contribute more to Open Source projects.
-- ⚡ Fun fact: I love to solve problems on [LeetCode](https://leetcode.com/parser01).
+Bengaluru, India · [Portfolio](https://parser01.duckdns.org) · [LinkedIn](https://www.linkedin.com/in/parser01/) · [Email](mailto:pawanandaman@gmail.com)
 
-### Connect with me:
+I build Python backend APIs, platform tooling, and reliable engineering workflows. I have 2+ years of software engineering experience at Telaverge Communications, including telecom R&D work and a client engagement with Zebra Technologies.
 
-Feel free to connect with me on the following platforms:
+Since March 2026, I have contributed to a hardware-validation orchestration platform using Python asyncio, LangGraph, typed MCP tools, LiteLLM, and SQLite-backed job recovery. Earlier work includes telecom REST APIs, a Python/MongoDB application marketplace, production reliability fixes, and HTTP/2 simulator improvements.
 
-- LinkedIn: https://www.linkedin.com/in/parser01/
-- Twitter: https://twitter.com/PawanKu27113141
-- Email: pawanandaman@gmail.com
+## Selected projects
 
-### Skills and Tools
-Here are some of the tools and technologies I'm familiar with:
+- **Flaky Test Detective** — FastAPI service that ingests JUnit reports and ranks flaky tests by rolling pass/fail flip rate using SQL window functions. PostgreSQL, optional LiteLLM summaries, Docker Compose, and pytest. [Details](https://parser01.duckdns.org/#work)
+- **Issue Tracker REST API** — Django REST Framework API with relational constraints, role-based access, filtering, pagination, Redis caching, and automated tests. [Details](https://parser01.duckdns.org/#work)
 
-- Languages: C, C++, Python, JavaScript
-- Frameworks:  Flask, Bootstrap
-- Libraries: NumPy, Pandas, Matplotlib
-- Databases: MySQL
-- Other tools: Git, GitHub, Jupyter Notebook, VS Code, Atom
+## Technical focus
 
+- **Languages:** Python
+- **Backend:** FastAPI, Django REST Framework, REST APIs, asynchronous Python
+- **Systems:** Distributed systems, system design, reliability, test infrastructure
+- **GenAI integrations:** LangGraph, LiteLLM, MCP, RAG
+- **Data:** PostgreSQL, MongoDB, SQLite, Redis
+- **Tools:** Docker, Linux, Git, CI/CD, pytest
 
-### 📕 Latest Blog Posts
+## Contact
 
-<!-- BLOG-POST-LIST:START -->
-- [A Year of Regret: The Journey of Self-Discovery](https://pawanbgs.blogspot.com/2023/01/a-year-of-regret-journey-of-self.html)
-- [The Lost Girl](https://pawanbgs.blogspot.com/2021/02/the-lost-girl.html)
-<!-- BLOG-POST-LIST:END -->
-
-➡️ [more blog posts...](https://pawanbgs.blogspot.com/)
-
----
-
-⭐️ From [Pawan Kumar](https://pawanbgs0.github.io/Portfolio/)
+[Portfolio and résumé](https://parser01.duckdns.org) · [LinkedIn](https://www.linkedin.com/in/parser01/) · [Email](mailto:pawanandaman@gmail.com)
