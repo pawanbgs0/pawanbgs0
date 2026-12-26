@@ -16,9 +16,12 @@ I build Python backend services, reliable APIs, and recoverable engineering work
 
 | Project | Engineering focus |
 | --- | --- |
+| [Sentinel AI Gateway](https://github.com/pawanbgs0/sentinel-ai-gateway) | FastAPI, simulated model failover, real MCP stdio tool calls, tenant token buckets, policy and observability console. |
 | [Hybrid Rate Limiter](https://github.com/pawanbgs0/hybrid-rate-limiter/tree/develop#readme) | Java/Spring Boot, Redis/Lua token buckets, concurrency, fallback strategies and Micrometer metrics. Personal project with unit and integration test code. |
-| Flaky Test Detective | FastAPI, PostgreSQL window functions, JUnit report ingestion, test history and failure trends, pytest. |
-| Issue Tracker REST API | Django REST Framework, PostgreSQL, Redis, role-based access, relational constraints and automated authorization/CRUD tests. |
+| [Flaky Test Detective](https://github.com/pawanbgs0/flaky-test-detective) | FastAPI, PostgreSQL window functions, JUnit ingestion, instability ranking and interactive analytics dashboard. |
+| [Issue Tracker REST API](https://github.com/pawanbgs0/issue-tracker-rest-api) | Django REST Framework, PostgreSQL, Redis versioned caching, scoped roles and Kanban workspace. |
+
+The three Python projects were developed with AI assistance in December 2026.
 
 More project details: [parser01.in](https://parser01.in).
 
