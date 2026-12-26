@@ -1,27 +1,32 @@
 # Pawan Kumar
 
-**Backend Software Engineer | Distributed Systems & Platform Engineering | Python, Microservices, Redis, MongoDB and Gen AI**
+**Backend Software Engineer | Python, Distributed Systems & Agentic AI Platforms**
 
-Bengaluru, India · [Portfolio](https://parser01.duckdns.org) · [LinkedIn](https://www.linkedin.com/in/parser01/) · [Email](mailto:pawanandaman@gmail.com)
+Bengaluru, India · [Portfolio](https://parser01.in) · [LinkedIn](https://www.linkedin.com/in/parser01/) · [Email](mailto:pawanandaman@gmail.com)
 
-I build Python backend APIs, platform tooling, and reliable engineering workflows. I have 2+ years of software engineering experience at Telaverge Communications, including telecom R&D work and a client engagement with Zebra Technologies.
+I build Python backend services, reliable APIs, and recoverable engineering workflows. I have 2+ years of software engineering experience at Telaverge Communications, including a client engagement with Zebra Technologies.
 
-Since March 2026, I have contributed to a hardware-validation orchestration platform using Python asyncio, LangGraph, typed MCP tools, LiteLLM, and SQLite-backed job recovery. Earlier work includes telecom REST APIs, a Python/MongoDB application marketplace, production reliability fixes, and HTTP/2 simulator improvements.
+### Engineering experience
 
-## Selected projects
+- **Agent orchestration:** Contributed to a hardware-validation platform; built concurrent execution workflows with Python asyncio and LangGraph, a custom MCP server with typed tool interfaces, SQLite-backed job recovery, and LiteLLM integrations with retries and structured logging.
+- **API reliability:** Built REST APIs with validation and error handling; investigated timeout, serialization, and downstream bottlenecks, reducing API failures by approximately 15%.
+- **Developer tooling:** Added programmable delays and dynamic plugin loading to an HTTP/2 simulator, increasing automated regression coverage by approximately 40%; developed Python/MongoDB workflows for third-party application configuration.
 
-- **Flaky Test Detective** — FastAPI service that ingests JUnit reports and ranks flaky tests by rolling pass/fail flip rate using SQL window functions. PostgreSQL, optional LiteLLM summaries, Docker Compose, and pytest. [Details](https://parser01.duckdns.org/#work)
-- **Issue Tracker REST API** — Django REST Framework API with relational constraints, role-based access, filtering, pagination, Redis caching, and automated tests. [Details](https://parser01.duckdns.org/#work)
+### Selected projects
 
-## Technical focus
+| Project | Engineering focus |
+| --- | --- |
+| [Hybrid Rate Limiter](https://github.com/pawanbgs0/hybrid-rate-limiter/tree/develop#readme) | Java/Spring Boot, Redis/Lua token buckets, concurrency, fallback strategies and Micrometer metrics. Personal project with unit and integration test code. |
+| Flaky Test Detective | FastAPI, PostgreSQL window functions, JUnit report ingestion, test history and failure trends, pytest. |
+| Issue Tracker REST API | Django REST Framework, PostgreSQL, Redis, role-based access, relational constraints and automated authorization/CRUD tests. |
 
-- **Languages:** Python
-- **Backend:** FastAPI, Django REST Framework, REST APIs, asynchronous Python
-- **Systems:** Distributed systems, system design, reliability, test infrastructure
-- **GenAI integrations:** LangGraph, LiteLLM, MCP, RAG
+More project details: [parser01.in](https://parser01.in).
+
+### Technical focus
+
+- **Languages:** Python, Java, C++
+- **Backend:** FastAPI, Django REST Framework, REST APIs, asyncio, microservices
+- **AI integrations:** LangGraph, MCP, LiteLLM, OpenSearch
 - **Data:** PostgreSQL, MongoDB, SQLite, Redis
-- **Tools:** Docker, Linux, Git, CI/CD, pytest
+- **Engineering:** Docker, Linux, Git, CI/CD, pytest, DSA and system design
 
-## Contact
-
-[Portfolio and résumé](https://parser01.duckdns.org) · [LinkedIn](https://www.linkedin.com/in/parser01/) · [Email](mailto:pawanandaman@gmail.com)
